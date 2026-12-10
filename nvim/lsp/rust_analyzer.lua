@@ -1,13 +1,10 @@
 return {
     settings = {
         ["rust-analyzer"] = {
-            checkOnSave = { command = "clippy" },
-            cargo = { allFeatures = true },
+            check = { command = "clippy" },
+            cargo = { features = "all" },
             inlayHints = {
                 bindingModeHints = { enable = true },
-                chainingHints = { enable = true },
-                parameterHints = { enable = true },
-                typeHints = { enable = true },
             },
         },
     },
