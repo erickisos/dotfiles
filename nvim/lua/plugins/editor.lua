@@ -83,6 +83,17 @@ return {
             telescope.setup({
                 defaults = {
                     path_display = { "truncate" },
+                    -- fd and ripgrep already respect .gitignore. These also
+                    -- filter generated directories from non-filesystem pickers.
+                    file_ignore_patterns = {
+                        "%.git/",
+                        "%.gradle/",
+                        "build/",
+                        "target/",
+                        "node_modules/",
+                        "dist/",
+                        "coverage/",
+                    },
                     mappings = {
                         i = {
                             ["<C-j>"] = "move_selection_next",

@@ -67,8 +67,11 @@ activation, and keymaps. Leaders are set before plugins load.
 `gd`, `gD`, `gr`, `gi`, and `K` retain their LSP meanings. Code actions and
 formatting also work on visual selections. Formatting uses the attached LSP;
 project-local Prettier and ESLint are not configured yet. Telescope and Blink
-accept `C-j`/`C-k` for selection. In the `SPC .` file picker, type a new path
-and press `C-n` to open it with `:edit`; it is created on the first save.
+accept `C-j`/`C-k` for selection. Telescope's `fd`/ripgrep backends respect
+`.gitignore`; generated directories such as `build/`, `target/`, `.gradle/`,
+and `node_modules/` are additionally filtered from all pickers. In the `SPC .`
+file picker, type a new path and press `C-n` to open it with `:edit`; it is
+created on the first save.
 
 ## Tasks
 
